@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-d2i05^&!4lfz7hg5lxbsf-+)*$8q=vs4_nv%!eli!(x6g!kv5a'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ['www.sweetsstudy.com']
 CSRF_TRUSTED_ORIGINS = [
