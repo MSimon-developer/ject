@@ -25,8 +25,10 @@ SECRET_KEY = 'django-insecure-d2i05^&!4lfz7hg5lxbsf-+)*$8q=vs4_nv%!eli!(x6g!kv5a
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*']
-
+ALLOWED_HOSTS = ['www.sweetsstudy.com']
+CSRF_TRUSTED_ORIGINS = [
+    'https://www.sweetsstudy.com'
+]
 
 # Application definition
 
