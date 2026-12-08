@@ -26,14 +26,14 @@ SECRET_KEY = 'django-insecure-d2i05^&!4lfz7hg5lxbsf-+)*$8q=vs4_nv%!eli!(x6g!kv5a
 DEBUG = False
 
 ALLOWED_HOSTS = [
-    'www.juvvas.com',
-    'juvvas.com',
+    'www.filesharingsweetstudy.com',
+    'filesharingsweetstudy.com',
     'localhost',
     '127.0.0.1',
 ]
 CSRF_TRUSTED_ORIGINS = [
-    'https://www.juvvas.com',
-    'https://juvvas.com',
+    'https://www.filesharingsweetstudy.com',
+    'https://filesharingsweetstudy.com',
     'http://localhost:8000',
 ]
 
