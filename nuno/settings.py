@@ -32,8 +32,8 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
 ]
 CSRF_TRUSTED_ORIGINS = [
-    'https://www.sweetsstudy.com',
-    'https://sweetsstudy.com',
+    'https://www.juvvas.com',
+    'https://juvvas.com',
     'http://localhost:8000',
 ]
 
