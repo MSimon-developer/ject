@@ -26,8 +26,8 @@ SECRET_KEY = 'django-insecure-d2i05^&!4lfz7hg5lxbsf-+)*$8q=vs4_nv%!eli!(x6g!kv5a
 DEBUG = False
 
 ALLOWED_HOSTS = [
-    'www.sweetsstudy.com',
-    'sweetsstudy.com',
+    'www.juvvas.com',
+    'juvvas.com',
     'localhost',
     '127.0.0.1',
 ]
